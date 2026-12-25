@@ -1,4 +1,23 @@
 {
-  "pending": [],
+  "pending": [
+    {
+      "id": "edit_1798219095143_45lh3v",
+      "type": "Image Update Suggestion",
+      "contextId": "navin-kumar-navin-bandwar",
+      "userName": "Navin Kumar Navin",
+      "userUsername": "",
+      "suggestedBy": "",
+      "timestamp": "2026-12-25T17:18:15.143Z",
+      "pendingImageUrl": "/images/pending/edit_1798219093689_yyorku.jpg",
+      "intent": "image_update",
+      "filePath": "data/people.json",
+      "targetType": "person",
+      "field": "",
+      "oldValue": "",
+      "newValue": "",
+      "currentImagePath": "Unknown",
+      "jsonObj": {}
+    }
+  ],
   "approved": []
 }
