@@ -39,6 +39,16 @@
       "photo": "/images/contributors/anshkumarhere.jpg?t=1794220281483",
       "joinedAt": "2026-11-08",
       "hasChangedUsername": true
+    },
+    {
+      "id": "navin",
+      "username": "@navin",
+      "displayName": "Navin Kumar Navin",
+      "email": "",
+      "bio": "",
+      "photo": "",
+      "joinedAt": "2026-12-25",
+      "hasChangedUsername": false
     }
   ]
 }
