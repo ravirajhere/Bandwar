@@ -14,9 +14,18 @@
       "name": "Navin Kumar Navin",
       "role": "Politician & Teacher",
       "locality": "Bandwar",
+      "birthplace": "Begusarai, Bihar",
+      "photo": "/images/people/navin-kumar-navin-bandwar.jpg",
+      "photoAlt": "Navin kumar Navin, Teacher and Politician from Bandwar",
+      "titles": [
+        "Teacher",
+        "Politician",
+        "MLC Darbhanga",
+        "Cultural Head"
+      ],
       "bio": "A prominent political figure from Bandwar, actively involved in local governance and community development in the Begusarai district.",
-      "lastUpdated": "2026-11-08",
-      "lastEditedBy": "Verified Editor (Telegram)"
+      "lastUpdated": "2026-12-25",
+      "lastEditedBy": "Navin"
     },
     {
       "id": "girija-singh-bandwar",
